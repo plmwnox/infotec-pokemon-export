@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>INFOTEC 2025 - Edição Pokémon Futurista</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@500;600;700&family=Inter:wght@300;400;600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="pokemon-future-site">
+        <!-- Background Animado -->
+        <div class="animated-bg">
+            <div class="grid-pattern"></div>
+        </div>
+
+        <!-- Header e Navbar -->
+        <header class="header" id="header">
+            <div class="header-container">
+                <div class="logo">
+                    <span class="logo-icon">⚡</span>
+                    <span class="logo-text">INFO<span class="logo-accent">TEC</span> 2025</span>
+                </div>
+
+                <div class="header-actions">
+                    <button id="theme-toggle" class="theme-toggle-btn" aria-label="Mudar tema">🌓</button>
+                    <button class="mobile-menu-toggle" id="mobile-menu" aria-label="Abrir menu">
+                        <span class="bar"></span>
+                        <span class="bar"></span>
+                        <span class="bar"></span>
+                    </button>
+                </div>
+
+                <nav class="nav" id="nav-menu">
+                    <a href="#home" class="nav-link active">Início</a>
+                    <a href="#evento" class="nav-link">O Evento</a>
+                    <a href="#curso" class="nav-link">O Curso</a>
+                    <a href="#timeline" class="nav-link">Cronograma</a>
+                    <a href="#exposicoes" class="nav-link">Exposições</a>
+                    <a href="#credencial" class="nav-link">Credencial</a>
+                    <a href="#contato" class="nav-link">Contato</a>
+                </nav>
+            </div>
+        </header>
+
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <div class="institution-badge">ETEC DARCY PEREIRA DE MORAES</div>
+                    <h1 class="hero-title">Exposições de <span class="gradient-text">Informática</span></h1>
+                    <p class="hero-subtitle">
+                        Explore a inovação, criatividade e tecnologia aplicada nos projetos desenvolvidos pelos
+                        talentosos alunos do curso de Informática para Internet. Escolha seu projeto inicial e comece a
+                        jornada!
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#exposicoes" class="btn btn-primary">Ver Projetos</a>
+                        <a href="#credencial" class="btn btn-secondary">Gerar Credencial</a>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="pokemon-hero-container">
+                        <div class="pokemon-glow">⚡</div>
+                        <img id="hero-pokemon-img"
+                            src="https://images.gameinfo.album.gspacecloud.com/pokemon/main/miraidon-unbound.png"
+                            alt="Miraidon" class="floating-pokemon">
+                        <div class="pokemon-card">Miraidon #1008</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Evento Section -->
+        <section id="evento" class="evento">
+            <h2 class="section-title">A FETEC & INFOTEC</h2>
+            <div class="cards-grid">
+                <div class="info-card glass">
+                    <div class="card-icon">🎯</div>
+                    <h3>O que é o Evento?</h3>
+                    <p>A FETEC e a INFOTEC são eventos anuais promovidos por professores e alunos voltados à exposição
+                        de projetos práticos, experimentos científicos e soluções de desenvolvimento de sistemas
+                        modernos.</p>
+                </div>
+                <div class="info-card glass">
+                    <div class="card-icon">💻</div>
+                    <h3>Desenvolvimento Web</h3>
+                    <p>Se você ama tecnologia e deseja se aventurar na criação de sites, sistemas em nuvem e plataformas
+                        completas, o ecossistema Web apresentado aqui reflete as tendências de mercado de 2025.</p>
+                </div>
+                <div class="info-card glass">
+                    <div class="card-icon">🧠</div>
+                    <h3>Inovação Conectada</h3>
+                    <p>Projetos que unem criatividade e lógica de programação para solucionar problemas reais usando as
+                        mais recentes stacks tecnológicas do mercado.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Curso & Componentes Section -->
+        <section id="curso" class="curso-section">
+            <h2 class="section-title">O Curso Técnico</h2>
+            <p class="section-subtitle-center">Habilidades e competências desenvolvidas no itinerário formativo de
+                Informática para Internet:</p>
+
+            <div class="skills-grid">
+                <div class="skill-item glass">
+                    <span class="skill-badge tag-web">Frontend</span>
+                    <h4>Design & Interface</h4>
+                    <p>Construção de layouts modernos e responsivos utilizando HTML5, CSS3 avançado, frameworks visuais
+                        e JavaScript puro.</p>
+                </div>
+                <div class="skill-item glass">
+                    <span class="skill-badge tag-python">Backend</span>
+                    <h4>Lógica & Automação</h4>
+                    <p>Desenvolvimento de APIs robustas, scripts inteligentes em Python e integração segura com
+                        estruturas de servidores.</p>
+                </div>
+                <div class="skill-item glass">
+                    <span class="skill-badge tag-games">Database</span>
+                    <h4>Modelagem de Dados</h4>
+                    <p>Estruturação de bancos de dados relacionais para armazenamento, proteção e consulta veloz de
+                        relatórios acadêmicos e corporativos.</p>
+                </div>
+            </div>
+
+            <!-- Equipe de Orientadores -->
+            <h3 class="subsection-title">Conselho de Mestres (Orientadores)</h3>
+            <div class="teachers-grid">
+                <div class="teacher-card glass">
+                    <div class="avatar-frame">🧠</div>
+                    <h4>Coordenação do Curso</h4>
+                    <p>Gestão de matriz curricular e infraestrutura de laboratórios.</p>
+                </div>
+                <div class="teacher-card glass">
+                    <div class="avatar-frame">👨‍🏫</div>
+                    <h4>Banca de Desenvolvimento</h4>
+                    <p>Orientação em engenharia de software e arquitetura de sistemas.</p>
+                </div>
+                <div class="teacher-card glass">
+                    <div class="avatar-frame">👩‍🏫</div>
+                    <h4>Banca de Design & UX</h4>
+                    <p>Supervisão estética, usabilidade e acessibilidade de interfaces.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Timeline Section -->
+        <section id="timeline" class="timeline-section">
+            <h2 class="section-title">Cronograma de Evolução</h2>
+            <div class="timeline">
+                <div class="timeline-item left glass">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">09:00</div>
+                    <h3>Abertura do Evento</h3>
+                    <p>Boas-vindas aos visitantes e liberação das dex dos projetos de informática.</p>
+                </div>
+                <div class="timeline-item right glass">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">10:00</div>
+                    <h3>Apresentação de Projetos Web</h3>
+                    <p>Bancadas com soluções completas de frontend responsivo e dinâmico.</p>
+                </div>
+                <div class="timeline-item left glass">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">13:00</div>
+                    <h3>Apresentação de Jogos</h3>
+                    <p>Mecânicas interativas desenvolvidas para navegadores e aplicações desktop.</p>
+                </div>
+                <div class="timeline-item right glass">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">15:00</div>
+                    <h3>Encerramento</h3>
+                    <p>Avaliação final dos projetos e fechamento dos portais da INFOTEC 2025.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Exposições Section -->
+        <section id="exposicoes" class="exposicoes">
+            <h2 class="section-title">Galeria de Exposições</h2>
+
+            <div class="search-container glass">
+                <span class="search-icon">🔍</span>
+                <input type="text" id="project-search" placeholder="Buscar projetos por nome, tag ou Pokémon...">
+            </div>
+
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">Todos os Tipos</button>
+                <button class="filter-btn" data-filter="web">Tipo Água (Web)</button>
+                <button class="filter-btn" data-filter="games">Tipo Fogo (Jogos)</button>
+                <button class="filter-btn" data-filter="python">Tipo Elétrico (Python)</button>
+            </div>
+
+            <div class="projects-grid" id="projects-grid">
+                <div class="project-card glass" data-category="games" data-pokemon="iron-moth">
+                    <div class="project-header">
+                        <div class="pokemon-badge">Iron Moth</div>
+                        <span class="project-tag tag-games">Jogo 1 vs 1</span>
+                    </div>
+                    <div class="pokedex-img-container">
+                        <img data-poke-name="iron-moth" src="" alt="Iron Moth" class="poke-api-img">
+                    </div>
+                    <h3 class="project-title">Arena PvP Retro</h3>
+                    <p class="project-description">Desenvolvido em Python e JavaScript utilizando mecânicas ágeis de
+                        renderização em tela.</p>
+                    <a href="#" class="project-link">Acessar Dex (GitHub) →</a>
+                </div>
+
+                <div class="project-card glass" data-category="web" data-pokemon="iron-bundle">
+                    <div class="project-header">
+                        <div class="pokemon-badge">Iron Bundle</div>
+                        <span class="project-tag tag-web">Frontend</span>
+                    </div>
+                    <div class="pokedex-img-container">
+                        <img data-poke-name="iron-bundle" src="" alt="Iron Bundle" class="poke-api-img">
+                    </div>
+                    <h3 class="project-title">Portal da Feira</h3>
+                    <p class="project-description">Interface responsiva e rica construída com foco na melhor experiência
+                        de usuário (UX/UI).</p>
+                    <a href="#" class="project-link">Acessar Dex (GitHub) →</a>
+                </div>
+
+                <div class="project-card glass" data-category="python" data-pokemon="iron-hands">
+                    <div class="project-header">
+                        <div class="pokemon-badge">Iron Hands</div>
+                        <span class="project-tag tag-python">Automação</span>
+                    </div>
+                    <div class="pokedex-img-container">
+                        <img data-poke-name="iron-hands" src="" alt="Iron Hands" class="poke-api-img">
+                    </div>
+                    <h3 class="project-title">Análise de Dados Acadêmicos</h3>
+                    <p class="project-description">Script estruturado em Python para geração automática de relatórios de
+                        desempenho e notas.</p>
+                    <a href="#" class="project-link">Acessar Dex (GitHub) →</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gerador de Credencial Digital -->
+        <section id="credencial" class="credencial-section">
+            <h2 class="section-title">Credencial de Treinador</h2>
+            <p class="section-subtitle-center">Inscreva-se digitalmente para emitir seu crachá de acesso personalizado
+                do evento:</p>
+
+            <div class="credencial-container">
+                <div class="credencial-form-box glass">
+                    <div class="form-group">
+                        <label for="trainer-name">Nome do Treinador</label>
+                        <input type="text" id="trainer-name" placeholder="Ex: Chapolin" value="Chapolin">
+                    </div>
+                    <div class="form-group">
+                        <label for="trainer-class">Especialidade / Classe</label>
+                        <select id="trainer-class">
+                            <option value="Desenvolvedor Fullstack">Desenvolvedor Fullstack</option>
+                            <option value="Engenheiro de Python">Engenheiro de Python</option>
+                            <option value="UI/UX Designer">UI/UX Designer</option>
+                            <option value="Entusiasta de Jogos">Entusiasta de Jogos</option>
+                        </select>
+                    </div>
+                    <button id="generate-badge-btn" class="btn btn-primary" style="width: 100%;">Atualizar Passe de
+                        Elite</button>
+                </div>
+
+                <div class="badge-display glass" id="trainer-badge-card">
+                    <div class="badge-header">
+                        <span class="badge-logo">⚡ INFOTEC 2025</span>
+                        <span class="badge-status">PASSE ATIVO</span>
+                    </div>
+                    <div class="badge-body">
+                        <div class="badge-avatar">🤖</div>
+                        <div class="badge-info">
+                            <h3 id="display-name">Chapolin</h3>
+                            <p id="display-class">Desenvolvedor Fullstack</p>
+                            <small id="display-id">ID: #0025-2026</small>
+                        </div>
+                    </div>
+                    <div class="badge-footer">ETEC DARCY PEREIRA DE MORAES</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contato Section -->
+        <section id="contato" class="contato">
+            <h2 class="section-title">Fale Conosco</h2>
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <h3>Tem alguma dúvida?</h3>
+                    <p>Mande uma mensagem para a coordenação ou para a equipe organizadora do evento INFOTEC 2025.</p>
+                    <p class="contact-details">
+                        📍 Etec Darcy Pereira de Moraes<br>
+                        Siga-nos no Instagram e GitHub da FETEC!
+                    </p>
+                </div>
+
+                <form class="contact-form glass" id="contact-form">
+                    <div class="form-group">
+                        <label for="name">Treinador (Nome)</label>
+                        <input type="text" id="name" placeholder="Seu nome" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">E-mail de Contato</label>
+                        <input type="email" id="email" placeholder="Seu e-mail" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="msg">Mensagem / Relatório</label>
+                        <textarea id="msg" rows="4" placeholder="Sua mensagem..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary" style="width: 100%;">Enviar Mensagem</button>
+                </form>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>&copy; 2025 INFOTEC & FETEC Darcy. Desenvolvido com foco em Inovação, Tecnologia e Evolução.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
